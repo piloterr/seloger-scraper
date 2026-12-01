@@ -14,7 +14,7 @@ public class AgencyExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719");
+        String query = "query=" + enc("M4CABaoTPq6s1B6LAoxZ5n");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/seloger/agency?" + query))

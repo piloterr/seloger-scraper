@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/seloger/search")
-uri.query = URI.encode_www_form('query' => 'https://www.seloger.com/annonces/achat/appartement/bordeaux-33/')
+uri.query = URI.encode_www_form('query' => 'https://www.seloger.com/classified-search?distributionTypes=Buy&estateTypes=House,Apartment&locations=AD08FR13100')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

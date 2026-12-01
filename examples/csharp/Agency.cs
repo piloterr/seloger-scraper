@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719");
+    "query=" + Uri.EscapeDataString("M4CABaoTPq6s1B6LAoxZ5n");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/seloger/agency?" + query);
 var body = await response.Content.ReadAsStringAsync();

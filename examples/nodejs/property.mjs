@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node property.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.seloger.com/annonces/achat/appartement/bordeaux-33/capucins-saint-michel-nansouty-saint-genes/234462129.htm",
+  "query": "https://www.seloger.com/annonce/achat/nouvelle-aquitaine/gironde-33/bordeaux-33000/26681SW32D46",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/seloger/property?${params}`, {

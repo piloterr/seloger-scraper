@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/seloger/agency" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719
+  --data-urlencode query=M4CABaoTPq6s1B6LAoxZ5n

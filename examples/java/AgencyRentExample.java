@@ -14,7 +14,7 @@ public class AgencyRentExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("18317");
+        String query = "query=" + enc("7RznN5meLVFjnybjBiLYAD");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/seloger/agency/rent?" + query))

@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node agency.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719",
+  "query": "M4CABaoTPq6s1B6LAoxZ5n",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/seloger/agency?${params}`, {

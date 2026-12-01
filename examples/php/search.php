@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'https://www.seloger.com/annonces/achat/appartement/bordeaux-33/',
+    'query' => 'https://www.seloger.com/classified-search?distributionTypes=Buy&estateTypes=House,Apartment&locations=AD08FR13100',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/seloger/search?' . $params);

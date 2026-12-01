@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node agency_rent.mjs
 
 const params = new URLSearchParams({
-  "query": "18317",
+  "query": "7RznN5meLVFjnybjBiLYAD",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/seloger/agency/rent?${params}`, {

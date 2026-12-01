@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719")
+	params.Set("query", "M4CABaoTPq6s1B6LAoxZ5n")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/seloger/agency?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

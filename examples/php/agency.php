@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php agency.php
 
 $params = http_build_query([
-    'query' => 'https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719',
+    'query' => 'M4CABaoTPq6s1B6LAoxZ5n',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/seloger/agency?' . $params);

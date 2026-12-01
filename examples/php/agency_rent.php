@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php agency_rent.php
 
 $params = http_build_query([
-    'query' => '18317',
+    'query' => '7RznN5meLVFjnybjBiLYAD',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/seloger/agency/rent?' . $params);

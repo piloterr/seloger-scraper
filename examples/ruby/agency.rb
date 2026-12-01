@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/seloger/agency")
-uri.query = URI.encode_www_form('query' => 'https://www.seloger.com/professionnels/agences-immobilieres/castanet-tolosan-31320/agence-21719')
+uri.query = URI.encode_www_form('query' => 'M4CABaoTPq6s1B6LAoxZ5n')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

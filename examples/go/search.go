@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.seloger.com/annonces/achat/appartement/bordeaux-33/")
+	params.Set("query", "https://www.seloger.com/classified-search?distributionTypes=Buy&estateTypes=House,Apartment&locations=AD08FR13100")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/seloger/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
