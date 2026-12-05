@@ -287,7 +287,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `id` | string |  |
 | `url` | string |  |
 | `logo` | object |  |
-| `logo.alt` | object |  |
+| `logo.alt` | null |  |
 | `logo.src` | string |  |
 | `name` | string |  |
 | `email` | string |  |
@@ -303,7 +303,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `address.latitude` | number |  |
 | `address.zip_code` | string |  |
 | `address.longitude` | number |  |
-| `network` | object |  |
+| `network` | null |  |
 | `reviews` | object |  |
 | `reviews.count` | integer |  |
 | `reviews.result[]` | object[] |  |
