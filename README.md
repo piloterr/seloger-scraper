@@ -18,11 +18,11 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [SeLoger Agency API](#seloger-agency-api) | `/v2/seloger/agency` | 3 | Retrieve detailed profile information for a SeLoger real estate agency including contact details, ratings, reviews, and address. |
-| [SeLoger Agency Rent API](#seloger-agency-rent-api) | `/v2/seloger/agency/rent` | 3 | Retrieve paginated rental listings published by a SeLoger agency from its agency ID, profile URL or legacy numeric ID. |
-| [SeLoger Agency Sale API](#seloger-agency-sale-api) | `/v2/seloger/agency/sale` | 3 | Retrieve paginated for-sale listings published by a SeLoger agency from its agency ID, profile URL or legacy numeric ID. |
-| [SeLoger Property API](#seloger-property-api) | `/v2/seloger/property` | 3 | Efficiently extract detailed data from a SeLoger real estate listing including agency info, pricing, photos, description, and property criteria. |
-| [SeLoger Search API](#seloger-search-api) | `/v2/seloger/search` | 3 | Efficiently extract real estate listings from SeLoger search pages for market insights, property management, and investment analysis. |
+| [SeLoger Agency API](#seloger-agency-api) | `/v2/seloger/agency` | 300 | Retrieve detailed profile information for a SeLoger real estate agency including contact details, ratings, reviews, and address. |
+| [SeLoger Agency Rent API](#seloger-agency-rent-api) | `/v2/seloger/agency/rent` | 300 | Retrieve paginated rental listings published by a SeLoger agency from its agency ID, profile URL or legacy numeric ID. |
+| [SeLoger Agency Sale API](#seloger-agency-sale-api) | `/v2/seloger/agency/sale` | 300 | Retrieve paginated for-sale listings published by a SeLoger agency from its agency ID, profile URL or legacy numeric ID. |
+| [SeLoger Property API](#seloger-property-api) | `/v2/seloger/property` | 300 | Efficiently extract detailed data from a SeLoger real estate listing including agency info, pricing, photos, description, and property criteria. |
+| [SeLoger Search API](#seloger-search-api) | `/v2/seloger/search` | 300 | Efficiently extract real estate listings from SeLoger search pages for market insights, property management, and investment analysis. |
 
 ## Table of contents
 
@@ -58,7 +58,7 @@ pip install requests        # Python
 
 Retrieve detailed profile information for a SeLoger real estate agency including contact details, ratings, reviews, and address.
 
-`GET | POST https://api.piloterr.com/v2/seloger/agency` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seloger/agency` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -314,7 +314,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve paginated rental listings published by a SeLoger agency from its agency ID, profile URL or legacy numeric ID.
 
-`GET | POST https://api.piloterr.com/v2/seloger/agency/rent` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seloger/agency/rent` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -830,7 +830,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve paginated for-sale listings published by a SeLoger agency from its agency ID, profile URL or legacy numeric ID.
 
-`GET | POST https://api.piloterr.com/v2/seloger/agency/sale` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seloger/agency/sale` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1348,7 +1348,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Efficiently extract detailed data from a SeLoger real estate listing including agency info, pricing, photos, description, and property criteria.
 
-`GET | POST https://api.piloterr.com/v2/seloger/property` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seloger/property` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -2279,7 +2279,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Efficiently extract real estate listings from SeLoger search pages for market insights, property management, and investment analysis.
 
-`GET | POST https://api.piloterr.com/v2/seloger/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seloger/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -2937,7 +2937,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/seloger/agency` **3**, `/v2/seloger/agency/rent` **3**, `/v2/seloger/agency/sale` **3**, `/v2/seloger/property` **3**, `/v2/seloger/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/seloger/agency` **300**, `/v2/seloger/agency/rent` **300**, `/v2/seloger/agency/sale` **300**, `/v2/seloger/property` **300**, `/v2/seloger/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the SeLoger API return?
 
